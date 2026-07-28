@@ -1,0 +1,217 @@
+/* =========================================================================
+   7Mind Design System — Colors & Type
+   ========================================================================= */
+
+/* -----  Web fonts  ------------------------------------------------------- */
+@font-face {
+  font-family: "Bogue";
+  src: url("fonts/Bogue-Medium.otf") format("opentype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Bogue";
+  src: url("fonts/Bogue-MediumItalic.otf") format("opentype");
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Bogue";
+  src: url("fonts/Bogue-Semibold.otf") format("opentype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Bogue";
+  src: url("fonts/Bogue-SemiboldItalic.otf") format("opentype");
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Kommon Grotesk";
+  src: url("fonts/KommonGrotesk-Light.otf") format("opentype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Kommon Grotesk";
+  src: url("fonts/KommonGrotesk-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Kommon Grotesk";
+  src: url("fonts/KommonGrotesk-Italic.otf") format("opentype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Kommon Grotesk";
+  src: url("fonts/KommonGrotesk-SemiBold.otf") format("opentype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Kommon Grotesk";
+  src: url("fonts/KommonGrotesk-SemiBoldItalic.otf") format("opentype");
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Kommon Grotesk";
+  src: url("fonts/KommonGrotesk-Bold.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  /* ------  Brand colors  ----------------------------------------------- */
+  /* PRIMARY — anchor colors, used first */
+  --color-spotlight: #007D80;   /* Spotlight (deep teal) — primary brand */
+  --color-azur-deep: #00505A;   /* Azur (deeper teal)    — primary brand pair */
+
+  /* HIGHLIGHTS — CTAs, icons, key accents */
+  --color-bright-green:  #DFFFCA; /* "bright green" — primary highlight */
+  --color-bright-yellow: #FFFF55; /* "bright yellow" — primary highlight */
+  --color-warm-yellow:   #FFE483; /* warm yellow — secondary highlight only when contrast needed */
+
+  /* SUPPORTING (background pastels & secondary surfaces) */
+  --color-water:           #9BCDFA; /* Water — sky-blue accent */
+  --color-azur-sky:        #DFEFEB; /* pale aqua wash */
+  --color-frog:            #DEF0D2; /* Frog — pale leaf */
+  --color-light-dry-grass: #E1E6D7; /* Light dry grass — muted sage */
+  --color-hay:             #FBE5D0; /* Hay — warm peach */
+  --color-beige:           #EFCAA6; /* Beige — sandy ochre */
+  --color-cream:           #F8ECC2; /* Cream — pale buttery */
+  --color-grapefruit:      #F58C8C; /* Grapefruit — coral accent */
+  --color-orange-flag:     #E14B3C; /* Orange — used sparingly as a "flag" colour */
+  --color-alabaster:       #FBF9F8; /* Alabaster — near-white surface */
+  --color-paper:           #F1F0E8; /* Paper — warm off-white surface */
+  --color-paper-cool:      #F5F5F0; /* cool warm-white */
+
+  /* ESSENTIAL — neutrals */
+  --color-ink:        #0D0D0D;  /* primary text */
+  --color-ink-2:      #1A1A1A;  /* secondary text */
+  --color-charcoal:   #2B2B2A;  /* dark surface (slides, hero bg) */
+  --color-graphite:   #434343;  /* deep neutral */
+  --color-black:      #000000;
+  --color-white:      #FFFFFF;
+  --color-mist:       #F5F5F5;  /* surface tint */
+
+  /* ------  Semantic surface / text  ----------------------------------- */
+  --bg:           var(--color-alabaster);   /* default page background */
+  --bg-warm:      var(--color-paper);       /* warm secondary background */
+  --bg-dark:      var(--color-charcoal);    /* hero / dark sections */
+  --bg-primary:   var(--color-spotlight);   /* brand-colored surface */
+
+  --fg:           var(--color-ink);          /* primary text on light */
+  --fg-2:         var(--color-ink-2);        /* secondary text */
+  --fg-muted:     #5B5B5B;                   /* tertiary text */
+  --fg-inverse:   var(--color-white);        /* text on dark/brand bg */
+
+  --border:       rgba(13, 13, 13, 0.10);    /* hairline divider */
+  --border-strong:rgba(13, 13, 13, 0.20);
+
+  --cta:          var(--color-spotlight);
+  --cta-fg:       var(--color-white);
+  --cta-highlight: var(--color-bright-yellow);  /* "highlight" CTA */
+  --cta-highlight-fg: var(--color-ink);
+
+  /* ------  Spacing scale (4-px base, gentle/airy)  -------------------- */
+  --space-1:  4px;
+  --space-2:  8px;
+  --space-3:  12px;
+  --space-4:  16px;
+  --space-5:  24px;
+  --space-6:  32px;
+  --space-7:  48px;
+  --space-8:  64px;
+  --space-9:  96px;
+  --space-10: 128px;
+
+  /* ------  Radii  ----------------------------------------------------- */
+  --radius-xs: 6px;
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;     /* default for cards */
+  --radius-xl: 36px;     /* hero / large surfaces */
+  --radius-pill: 999px;  /* buttons, chips, badges */
+
+  /* ------  Shadows (soft, low-contrast)  ------------------------------ */
+  --shadow-xs: 0 1px 2px rgba(13, 13, 13, 0.04);
+  --shadow-sm: 0 2px 8px rgba(13, 13, 13, 0.05);
+  --shadow-md: 0 8px 24px rgba(13, 13, 13, 0.08);
+  --shadow-lg: 0 24px 60px rgba(13, 13, 13, 0.12);
+
+  /* ------  Motion  ---------------------------------------------------- */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1); /* @kind other */
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1); /* @kind other */
+  --dur-fast: 160ms;   /* @kind other */
+  --dur-base: 280ms;   /* @kind other */
+  --dur-slow: 600ms;   /* @kind other */
+  --dur-breath: 4000ms; /* @kind other */ /* breath-pace pulse for ambient ui */
+
+  /* ------  Type primitives  ------------------------------------------- */
+  --font-display: "Bogue", "Cormorant Garamond", "Spectral", Georgia, serif;
+  --font-body:    "Kommon Grotesk", "Inter", "Helvetica Neue", Arial, sans-serif;
+
+  /* ------  Type scale (semantic)  ------------------------------------- */
+  /* Display — Bogue Medium, set tight. For hero headlines. */
+  --font-display-xl: 600 96px/0.95 var(--font-display);
+  --font-display-lg: 500 72px/1.00 var(--font-display);
+  --font-display-md: 500 56px/1.02 var(--font-display);
+  --font-display-sm: 500 40px/1.05 var(--font-display);
+
+  /* Heading — Kommon Grotesk Bold/SemiBold. For UI titles, eyebrows. */
+  --font-h1: 700 48px/1.05 var(--font-body);
+  --font-h2: 700 36px/1.10 var(--font-body);
+  --font-h3: 600 24px/1.20 var(--font-body);
+  --font-h4: 600 18px/1.30 var(--font-body);
+
+  /* Body — Kommon Grotesk Regular. */
+  --font-body-lg: 400 20px/1.55 var(--font-body);
+  --font-body-md: 400 16px/1.55 var(--font-body);
+  --font-body-sm: 400 14px/1.50 var(--font-body);
+
+  /* Utility */
+  --font-eyebrow: 600 12px/1.00 var(--font-body); /* uppercase, tracked */
+  --font-caption: 400 13px/1.40 var(--font-body);
+  --font-mono:    400 14px/1.55 ui-monospace, "SFMono-Regular", Menlo, monospace;
+}
+
+/* -----  Base / element defaults  ---------------------------------------- */
+html, body {
+  background: var(--bg);
+  color: var(--fg);
+  font: var(--font-body-md);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+h1 { font: var(--font-display-lg); letter-spacing: -0.01em; margin: 0; }
+h2 { font: var(--font-display-md); letter-spacing: -0.005em; margin: 0; }
+h3 { font: var(--font-h2); margin: 0; }
+h4 { font: var(--font-h3); margin: 0; }
+h5 { font: var(--font-h4); margin: 0; }
+
+p  { font: var(--font-body-md); margin: 0; }
+small, .caption { font: var(--font-caption); color: var(--fg-muted); }
+code { font: var(--font-mono); }
+
+.eyebrow {
+  font: var(--font-eyebrow);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--fg-muted);
+}
